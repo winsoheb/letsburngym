@@ -1,0 +1,16 @@
+{
+    "gym_name": "Lets Burn Gym",
+    "address": "123 Fitness Avenue, Muscle District, Iron City",
+    "phone": "+1 (555) 123-4567",
+    "rating": "4.9/5",
+    "opening_hours": {
+        "Monday - Friday": "05:00 AM - 11:00 PM",
+        "Saturday": "06:00 AM - 09:00 PM",
+        "Sunday": "08:00 AM - 04:00 PM"
+    },
+    "description": "Lets Burn Gym is the city's premiere fitness destination. We offer a high-intensity environment with top-of-the-line equipment, expert trainers, and a supportive community to help you crush your fitness goals.",
+    "owner": {
+        "name": "Aruna",
+        "title": "Founder & Head Coach"
+    }
+}

@@ -1,0 +1,5 @@
+venv/
+.gemini/
+__pycache__/
+*.csv
+justdial_scraper.py
