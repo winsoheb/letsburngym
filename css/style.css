@@ -61,6 +61,10 @@ nav.scrolled {
     align-items: center;
 }
 
+.menu-btn {
+    display: none;
+}
+
 .logo {
     font-size: 1.7rem;
     font-weight: 900;
@@ -217,6 +221,53 @@ footer {
 
 /* Responsive */
 @media (max-width: 768px) {
-    .nav-links { display: none; }
+    .menu-btn {
+        display: block;
+        cursor: pointer;
+        z-index: 101;
+    }
+
+    .menu-btn span {
+        display: block;
+        width: 25px;
+        height: 3px;
+        background: var(--text);
+        margin: 5px 0;
+        transition: 0.3s;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        height: 100vh;
+        background: var(--dark-light);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        z-index: 99;
+    }
+
+    .nav-links.active {
+        right: 0;
+    }
+
+    .nav-links a {
+        font-size: 1.5rem;
+    }
+
+    .menu-btn.active span:nth-child(1) {
+        transform: rotate(-45deg) translate(-5px, 6px);
+    }
+    .menu-btn.active span:nth-child(2) {
+        opacity: 0;
+    }
+    .menu-btn.active span:nth-child(3) {
+        transform: rotate(45deg) translate(-5px, -7px);
+    }
+
     .hero-content h1 { font-size: 3rem; }
 }
